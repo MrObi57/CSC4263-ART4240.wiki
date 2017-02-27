@@ -1,2 +1,2 @@
-[[ Introduction ]] \n
-[[ Game Description ]]
+1. [[ Introduction ]]
+2. [[ Game Description ]]
