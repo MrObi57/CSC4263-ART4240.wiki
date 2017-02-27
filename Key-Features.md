@@ -1,0 +1,1 @@
+what makes the game stand out? what features / mechanics should  be advertised?
