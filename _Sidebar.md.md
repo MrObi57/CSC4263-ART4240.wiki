@@ -1,8 +1,8 @@
 * [[ Introduction ]]
 * Game Design
-..* [[ Game Description ]]
-..* [[ Key Features ]]
-..* [[ Gameplay ]]
+..+ [[ Game Description ]]
+..+ [[ Key Features ]]
+..+ [[ Gameplay ]]
 * Technical
 ..* [[ Controls ]]
 ..* [[ Game Mechanics ]]
