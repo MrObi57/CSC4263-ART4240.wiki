@@ -1,16 +1,16 @@
 * [[ Introduction ]]
-* Game Design
+* **Game Design**
 	* [[ Game Description ]]
 	* [[ Key Features ]]
 	* [[ Gameplay ]]
-* Technical
+* **Technical**
 	* [[ Controls ]]
 	* [[ Game Mechanics ]]
-* Art
+* **Art**
 	* [[ Art Style ]]
 	* [[ Concept Art ]]
-* Music & Sound
+* **Music & Sound**
 	* [[ Music Style ]]
-* Development
+* **Development**
 	* [[ Data Structures ]]
 	* [[ Sound Effects ]]
