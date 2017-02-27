@@ -1,0 +1,1 @@
+what are we going for? Vector art? pixel art?
