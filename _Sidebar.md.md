@@ -11,6 +11,6 @@
 	* [[ Concept Art ]]
 * **Music & Sound**
 	* [[ Music Style ]]
+	* [[ Sound Effects ]]
 * **Development**
 	* [[ Data Structures ]]
-	* [[ Sound Effects ]]
