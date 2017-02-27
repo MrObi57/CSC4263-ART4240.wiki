@@ -1,2 +1,4 @@
-1. [[ Introduction ]]
-2. [[ Game Description ]]
+* [[ Introduction ]]
+* [[ Game Description ]]
+* [[ Key Features ]]
+* [[ Concept Art ]]
