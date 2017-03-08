@@ -1,7 +1,7 @@
 [[ Home ]]
 * **Game Design**
-	* [[ Story & Setting ]]
 	* [[ Game Description ]]
+	* [[ Story & Setting ]]
 	* [[ Key Features ]]
 	* [[ Gameplay ]]
 * **Technical**
