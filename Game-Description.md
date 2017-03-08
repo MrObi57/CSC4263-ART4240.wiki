@@ -28,3 +28,12 @@
 # The Great Old Ones (_tentative list of ideas. only a small number of these will be in the game_)
 * Hastur
 * Dagon
+* Cthulhu
+
+# Stages (_tentative list of ideas. only a small number of these will be in the game_)
+* The Moon
+* The dark side of the Moon
+* Saturn
+* Ulthar
+* Underworld
+* The Enchanted Wood
