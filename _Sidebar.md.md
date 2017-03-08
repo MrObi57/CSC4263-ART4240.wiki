@@ -1,3 +1,4 @@
+[[ Home ]]
 * **Game Design**
 	* [[ Story & Setting ]]
 	* [[ Game Description ]]
