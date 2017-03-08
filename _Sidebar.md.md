@@ -6,11 +6,11 @@
 * **Technical**
 	* [[ Controls ]]
 	* [[ Game Mechanics ]]
-* **Art**
+* **Assets**
 	* [[ Art Style ]]
 	* [[ Concept Art ]]
-* **Music & Sound**
 	* [[ Music Style ]]
+	* [[ Music ]]
 	* [[ Sound Effects ]]
 * **Development**
 	* [[ Data Structures ]]
