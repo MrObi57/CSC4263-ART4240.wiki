@@ -1,5 +1,5 @@
 * **Game Design**
-	* [[ Story/Setting ]]
+	* [[ Story & Setting ]]
 	* [[ Game Description ]]
 	* [[ Key Features ]]
 	* [[ Gameplay ]]
