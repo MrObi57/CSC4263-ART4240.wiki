@@ -1,1 +1,1 @@
-keyboard + mouse? Possibly controller?
+The movement of the tanks, control of the angle of the cannon, selecting and buying of special weapons will be mapped to the keyboard. Because the game is turn based, any amount of players can play using just one keyboard. The left and right arrow keys will move the tank left and right. The up and down arrow keys will adjust the angle of the cannon clockwise and counterclockwise. The arrows will also be used to navigate menus and select/buy special weapons
