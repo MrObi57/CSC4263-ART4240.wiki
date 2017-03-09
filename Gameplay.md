@@ -3,3 +3,11 @@ Playing and winning the game is influenced by a number of things: Angle of your 
 Everything you do in the game rewards you points and in between rounds you can buy upgrades and powerups from the shop to give you an advantage. 
 
 Since the map is randomly generated, the players may run into obstacles like water or mountains.
+
+![](http://i.imgur.com/undefined.png)
+
+Here you can see an example of the home screen where the users can see how to play and play.
+
+![](http://i.imgur.com/bEEiIWF.png)
+
+Here is a what a sample battlefield will look like when the game is started. 
