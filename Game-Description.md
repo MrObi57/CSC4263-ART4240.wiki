@@ -10,6 +10,12 @@ The two players will be spawned on opposite sides of a randomly generated map. T
 
 ### Looks
 
+All graphics are Lovecraft themed. 
+
+### Shop
+
+Between rounds players can access the shop and purchase various weapons and upgrades they can use in future rounds.
+
 
 
 
