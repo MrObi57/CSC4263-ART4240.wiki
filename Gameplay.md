@@ -4,7 +4,7 @@ Everything you do in the game rewards you points and in between rounds you can b
 
 Since the map is randomly generated, the players may run into obstacles like water or mountains.
 
-![](http://i.imgur.com/undefined.png)
+![](http://i.imgur.com/AqeGLhj.png)
 
 Here you can see an example of the home screen where the users can see how to play and play.
 
