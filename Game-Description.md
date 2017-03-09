@@ -6,7 +6,9 @@
 
 ### Structure
 
-The two players will be spawned on opposite sides of a randomly generated map. There will be multiple obstacles such as water, hills, mountains, snow, and ice. Both players may have to use their turn to blow up the land to be able to get to the other side of the map.
+The main menu will consist of multiple buttons such as: Play game, How to Play, About, and Exit Game. The How to play button will bring you to a screen giving the user a brief description of how to play the game and utilize the mechanics. The about button tell's the user about the development team and how the game was created. The play game obviously starts the game between the two players.
+
+The two players will be spawned on opposite sides of a randomly generated map. There will be multiple obstacles such as water, hills, mountains, snow, and ice. Both players may have to use their turn to blow up the land to be able to get to the other side of the map. Our about button gives
 
 ### Looks
 
