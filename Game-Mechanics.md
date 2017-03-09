@@ -1,2 +1,3 @@
 ![](http://i.imgur.com/FHokN39.png)
 ![](http://i.imgur.com/tkRnc59.png)
+There will be three different terrain types: grass, water and snow. Each will have a different properties. For instance, the snow land will have less friction than the grass. Also, tanks will not be able to travel as far per turn in water than they could on grass or snow. Also, firing out of water will reduce the maximum velocity of their shot.
