@@ -6,5 +6,10 @@
 
 ### Structure
 
+The two players will be spawned on opposite sides of a randomly generated map. There will be multiple obstacles such as water, hills, mountains, snow, and ice. Both players may have to use their turn to blow up the land to be able to get to the other side of the map.
+
+### Looks
+
+
 
 
