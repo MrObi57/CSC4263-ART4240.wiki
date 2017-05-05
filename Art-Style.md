@@ -1,1 +1,1 @@
-what are we going for? Vector art? pixel art?
+For the art assets in the game, we decided on a simpler, more cartoon feel for the game. It seems almost kind of like a simpler version of Angry Birds and the art also reflects that kind of feel as well.
