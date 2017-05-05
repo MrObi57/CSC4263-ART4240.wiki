@@ -1,1 +1,1 @@
-what style of music are we going for? (I'll probably make the music -Miles)
+The music calls back to older arcade games while feeling modern.
