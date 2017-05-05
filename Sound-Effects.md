@@ -1,1 +1,0 @@
-Here is where some examples of sound effects will be.
